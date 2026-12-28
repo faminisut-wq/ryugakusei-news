@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:18:27.032Z",
+ "updatedAt": "2026-12-28T22:22:33.851Z",
  "categories": [
   "栃木県",
   "雇用動向",
@@ -15,17 +15,45 @@
  ],
  "items": [
   {
-   "title": "プレスリリース：［参加無料・1/21オンライン］特定技能の自社支援とは？専任者なし・未経験の企業が、始める前に知っておきたいこと（PR TIMES）",
-   "source": "毎日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QSDg1d0FrVEtFNHdDNEZpR1JjcU02N1RRMmpkZUc1bjhIUTNQYjNWZnlpNWIyRC1MZHNpRWtXYXUzS1J6Z2RKVWt2d09FbENtMW1NMnpnMm94VEhvQXNweG50VC1OSjU5?oc=5",
-   "date": "2026-12-28T09:22:52.000Z",
+   "title": "人手を探していた6級公務員、人身売買犯扱いに…カンボジアで起きたこと",
+   "source": "매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xeUtQVV9NWld3VDRNaU5kdTdCbHpwM29aRGgySWVpdWF6MDFGMlRtbmdwTTJzNzdnb09UV011anNRb1dxRVYxMTM1LWM3MzVWS0E?oc=5",
+   "date": "2026-12-28T21:13:55.000Z",
+   "category": "人手不足"
+  },
+  {
+   "title": "2027年4月「育成就労制度」がスタート…外国人材の本人意向による転籍解禁で、企業に求められる対応と「優良認定」の重要性【社労士が解説】",
+   "source": "ゴールドオンライン",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ubXZTQldlTWVRRTFMZVc0UU04VWdCRWdhUVdoYjhabkVLdUF0dkN3MHFKaTVONks2MzhhaWJUQWJhaG55UjJJLWYyVnhDNVR6QXc?oc=5",
+   "date": "2026-12-28T20:00:00.000Z",
+   "category": "雇用動向"
+  },
+  {
+   "title": "外国人材、長く働ける環境整備 技能実習から定着へ支援",
+   "source": "日本経済新聞",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pNWMzdlR0emRPMEFlbUVwZU9GU1FrdWFsY0JMNHpPSDlGUDNUc2pGZzRmZk5DTXZjanJvNkVnWkNNbmd3NW9qRmVlVU94dDhISzBKdmxWYVpnS3docTRFVVVPSHVmbHhRcW5sbQ?oc=5",
+   "date": "2026-12-28T20:00:00.000Z",
+   "category": "技能実習・育成就労"
+  },
+  {
+   "title": "【参加無料・1/21オンライン】特定技能の自社支援とは？専任者なし・未経験の企業が、始める前に知っておきたいこと",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aVmY4dVlzVUNHODVsMHpScUcxUTRHd0ZjbEFkb3NidXlhQkJKWHlsTGVDSHR1SHZCMXVVMWsxd21zTFVQcTA3ekZGTzJDVklZUU1zWnUxNEE4Qlh0aWdOekZOSVdHQXFSc1Nv?oc=5",
+   "date": "2026-12-28T09:08:21.000Z",
    "category": "特定技能"
   },
   {
-   "title": "韓国公務員が海外で拘束…外国人材管理が俎上に",
+   "title": "韓国公務員が海外で拘束…外国人材の管理体制に疑問符",
    "source": "매일경제",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RTzR6ZUoyTmJJN1pEZ09NME1CeDhPZGI0bHo1Q283aDhzdFZaeGV6YWcyQTRjNnJJZzlMQnQzMkxiSFptX004b2xub2c1SzdzS2c?oc=5",
    "date": "2026-12-28T08:35:50.000Z",
+   "category": "人手不足"
+  },
+  {
+   "title": "AIが職を奪うというが、一方では人手不足も。解決策は？",
+   "source": "キヤノングローバル戦略研究所",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xalpTTlV4cDFKandxY01LczluMTRqbm5kMkZpMVRZV3I4R2JiVzBkeFNvTG5VeEJuc3EtaGthVEJLdXpWdmRFTnNRTHlnWG1fal8yaFYyMTdBQQ?oc=5",
+   "date": "2026-12-28T07:48:29.000Z",
    "category": "人手不足"
   },
   {
@@ -36,10 +64,10 @@
    "category": "技人国・留学生就職"
   },
   {
-   "title": "AIが職を奪うというが、一方では人手不足も。解決策は？",
-   "source": "キヤノングローバル戦略研究所",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xalpTTlV4cDFKandxY01LczluMTRqbm5kMkZpMVRZV3I4R2JiVzBkeFNvTG5VeEJuc3EtaGthVEJLdXpWdmRFTnNRTHlnWG1fal8yaFYyMTdBQQ?oc=5",
-   "date": "2026-12-28T05:58:58.000Z",
+   "title": "MIRAI X holdings、外国人ドライバー採用の無料セミナーを開催",
+   "source": "Dellows News",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OVUc2cmlHSFl0MUhSVTRwMkVXVktoYWdOTW1fNWlRWGxka0Y4bmFvN2MzczRtVzhpekVscFZDa0lZdTQwSnBv?oc=5",
+   "date": "2026-12-28T07:33:55.000Z",
    "category": "人手不足"
   },
   {
@@ -50,7 +78,7 @@
    "category": "ハローワーク"
   },
   {
-   "title": "独労働市場、27年の改善は小幅 製造業低迷で＝雇用庁長官",
+   "title": "独労働市場、27年の改善は小幅 製造業低迷で＝雇用庁長官 | ロイター",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa2l3ZnZPQnZHN215VlZhTXd4RlU1ZmdoWTBvUTRIeHZ6SkJrejFTWUlqcG41ZkowZmt0QmZiUXlkZUVnSk1MejJUQUJweHNFbWNENGJ3ZFpQWEtMNTJHQXMtcE5zNVR4NWwtVXA1OG9aZWFERHlGRno5azNFUW9YSkNrN0xxQQ?oc=5",
    "date": "2026-12-28T03:34:09.000Z",
@@ -120,13 +148,6 @@
    "category": "人手不足"
   },
   {
-   "title": "【ブログ】日本の製造業は外国人なしで成り立つのか？",
-   "source": "選挙ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zckdXaUJRaFVqNGtIU2c3eUZoWDNsM3NtaFBaMjgwRGJoWnEwM3hnSkZRb0UzQkdVc2JzOHBRRVl0R09uQzhJM0hBYmhORnd4WXREQXA1V0VlSEpNdDNV?oc=5",
-   "date": "2026-12-27T05:44:30.000Z",
-   "category": "人手不足"
-  },
-  {
    "title": "地方競馬、外国人厩務員が急増 人手不足で全体の2割、インド人多く (朝日新聞)",
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHladmNsdXFRcUY4eUlCb29jWmczY3ktS2JQOVJrQ1lzTnZjb3Izd1gyTEhLZnNLTkhyZWJOVGNNLUpTQ2VkRkhrcU14TFhvUXRNS1BCSGhSdkVTWE5XZ3NDQ3E1Y3JoMi14bTJtX3pSN2lsc2xWTXpDdkFpYkJ3cEF2OXBEc3JmRU9Nbjdn?oc=5",
@@ -141,16 +162,9 @@
    "category": "人手不足"
   },
   {
-   "title": "技能実習生の受け入れ事業所の6割で「労基法違反」、安全基準違反・賃金支払いの違反多く…アーク溶接で特殊健康診断を実施していなかったケースも",
-   "source": "にしやま行政書士事務所",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yTWlLLUpIZ1hqN3pPYXUtcjJqamw2aUNXWTdOVmhKVVFrR1BTLXFKS0ZFcHpKOEZZcnJCYWJJRS15V01KN2NFTkpHYThXZGlMbGVlNTVPODNDbkxMX2FnSQ?oc=5",
-   "date": "2026-12-26T21:27:01.000Z",
-   "category": "トラブル"
-  },
-  {
    "title": "人口減少なのに20代は4年で22万人も増えていた…海外進出を急ぐ日本企業が見落とす｢外国人400万人市場｣",
    "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91UnRMTlhQdDdFaVU4RlBjalFRMHRkOHJiSmN4UEZSaDFTc3JoZG9RUWg5NjNuYjZJcWpFVW11WlE0U0tkOFB5Sk9xcDdEWVpCVTNtMnhQeVQ2dlhvSmtwdlpNb25uVldJX0gyX2JoNA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zXzVvOF90WmhyNUgtSVQ5blBQMHI2ekphOGoyRTF0V2ZZbm5wbkZTS3hIbVhPcUVybXZLYTNqWGlTZTVYRmlQS3FSdjVSeHB3T1Y5b3k1Yk9SdDgzWkRFZHQtcndhbjRaU0VQN0dxMFA2dGFIREE?oc=5",
    "date": "2026-12-26T21:15:08.000Z",
    "category": "雇用動向"
   },
@@ -295,20 +309,6 @@
    "category": "技能実習・育成就労"
   },
   {
-   "title": "留学生向け「就活101」、全国10大学と連携し開催",
-   "source": "Dellows News",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SY2JxOWZ4clFuWVFPT1pQcGdoa00yTjhteVMwbXJUVWJIb3lkUkdWa09kRzlBeHNnZ291VnhYVENBSHlNelNz?oc=5",
-   "date": "2026-12-25T09:14:33.000Z",
-   "category": "技人国・留学生就職"
-  },
-  {
-   "title": "“エリートビザの闇”…外国人労働者「偽装技人国」【ガイア もう一つのエピソード】",
-   "source": "TVer",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EVHJQYzVnZHZhaW4yNHRxckliSkZ3U3k2YVo5ZWtjME42b0FzVzdGUnVRTjNKOTdiYzR2TlNSUkJ0cTRSVTlNb0VYaw?oc=5",
-   "date": "2026-12-25T08:53:30.000Z",
-   "category": "労働者数・統計"
-  },
-  {
    "title": "育成就労、4人に1人しか日本語学べない? でも「カバー可能」の訳 [外国人政策 高市早苗総理 自民党]",
    "source": "朝日新聞",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqNDVLUmdXNkV6dkFpaDJyWW1LU2JoaGFoVDBsa19zZlNyV2dqT01ZNUthelQ5U3hRX0UtcDZuWklGemlLdWFQOXlVa2Fyd0phY0tCNUotLXZWbjJ4OVVDNFE1TV9QZTQ?oc=5",
@@ -327,13 +327,6 @@
    "source": "静岡県森町",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPajVkcFZjNHpJTi1SYXIwMkMwM3hIYWFFTW9qeThzUUE0S1JwWW16S1NRcTFoVmNOTEVienBZMk55NzRKX2UzSUZNTDlCTHVtYTZtWVhzREMwNC1XTHBZNGxrU2drMkxuRFhOX2xEbURlRjRHeld4NXZiNHIwQWxjSFZzYjU5eDZM?oc=5",
    "date": "2026-12-25T08:14:58.000Z",
-   "category": "雇用動向"
-  },
-  {
-   "title": "外国人活躍企業を認証 岡山県が支援へ新制度 法令順守や日本語学習支援、共生後押し",
-   "source": "山陽新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TVFZnRTRXVS0xV1pLMnFINWtwcElYdWdKckNpMDZuRjlYQnVHVWI2SGxjbkp2S2V5SURzWHdKNzVweGxta1ZrdzBsY2o2RFBwUHc?oc=5",
-   "date": "2026-12-25T08:00:00.000Z",
    "category": "雇用動向"
   },
   {
@@ -444,16 +437,9 @@
   {
    "title": "【介護×特定技能セミナー】MIRAI X",
    "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCMU82RmZGYl9iRUNDdzZuYW1wNUtnN0hYU21QbDAxZUtiVGxUOUZMaGhqbFZqZkFVWnBvNVdXMzlscHZrMThQcUowSFQ5TGJOMzc0RVR1dXZIY0pOT2tZWXdKaUR1WE5JWFRQOGgyTWwzd0RzVUVKUWViWQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KblFLd0tuUXVFaTlnR3g1YkxuSS1iM3ppSEhMSmo3TlVPR3plZmY0Z3dwMFFqTElHakZsZGh1bXItenlzalVKR0VBVXFES1k4YjFKRTVreHMxOWxoU3Uza3JfQkswTUFmN1lIbnA4UHdnMHlWbHc?oc=5",
    "date": "2026-12-24T12:30:21.000Z",
    "category": "人手不足"
-  },
-  {
-   "title": "韓国に常住する15歳以上の外国人、初の180万人突破…月給300万ウォン以上の外国人賃金労働者は37％",
-   "source": "AFPBB News",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DeVpnZ0VwdVRMX2xrWm5xZk11UTRQMVJIY2RrWUlyZUNqTUxiU0lmUF9EWl9QWGZ5a3Q3SGo3aGU5VmlsLUlhc0lTYlRKaVc5R2dvVVdZTk9XNVlXdVFWRmEyb0dSb2NPLVZLUDhVRk5FQdIBVEFVX3lxTE5EUDhsMkRoVjBQbWQ4SGFFWDIxZDJQZ1d4a2hFUXhLZHNMd0Foenl2WFBLU3NjZzdvbGJCYnVRUENkbGRuNGdDMmxXTUFTNzcydXZPSA?oc=5",
-   "date": "2026-12-24T10:08:23.000Z",
-   "category": "賃金・待遇"
   },
   {
    "title": "韓国に常住する15歳以上の外国人、初の180万人突破…月給300万ウォン以上の外国人賃金労働者は37％（KOREA WAVE）",
@@ -470,25 +456,11 @@
    "category": "賃金・待遇"
   },
   {
-   "title": "高市政権が発足してから｢外国人の受け入れ｣は過去最多に…国民を無視して政府が密かに進める｢移民政策｣の闇【2026年1",
-   "source": "ニコニコニュース",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SVFNUOUlSTTM2SjB3ZDVYYWR5NWZMczRUT3hYcG9JV3dMbVU5MXk5QzFPTE1OUzUtSnA1dFoxQVVWeU1IdEg2emR2MkN6eTNheHZhVGN3a1BUczhkZjJrX2lyVGxuVmhnSms1SVBNQ0JuTFk?oc=5",
-   "date": "2026-12-24T09:21:36.000Z",
-   "category": "雇用動向"
-  },
-  {
-   "title": "高市政権が発足してから｢外国人の受け入れ｣は過去最多に…国民を無視して政府が密かに進める｢移民政策｣の闇【2026年11月BEST】 (3ページ目)",
-   "source": "PRESIDENT Online（プレジデントオンライン）",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IM0FQOERLSXczd1l5WGk1OHZTYVJqRzVOQ2lGbEJQODlFRHg4OVJXRmVmSE1NdVl1NTZGbEt2bGRYamdQeE9oOFhfaFFYOG84c1FUelNuN2k?oc=5",
-   "date": "2026-12-24T09:00:00.000Z",
-   "category": "人手不足"
-  },
-  {
    "title": "高市政権が発足してから｢外国人の受け入れ｣は過去最多に…国民を無視して政府が密かに進める｢移民政策｣の闇【2026年11月BEST】",
    "source": "PRESIDENT Online（プレジデントオンライン）",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05d1ptRG1tUHJ3YmFJUW13VTlWRE5qcUJjZGdyem1lUkhheWNFelM5ek5WdDZHVUdxOFdIdjIwNXhGMm5WWFJ3MFhGdkE5djd0WV81N1V5dTY?oc=5",
    "date": "2026-12-24T09:00:00.000Z",
-   "category": "賃金・待遇"
+   "category": "労働者数・統計"
   },
   {
    "title": "外国人求職者と企業をつなぐ…就職にとどまらず定着まで支援",
@@ -496,13 +468,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tX1lXbDBTRlFzRFpjck1Qak1ZTjQzaDhPQlIweWhiSDZrNUpCOWQyZGVCOG1YVnFvYmh2bUJ1X3h1Q0M3RVR6bHlQTEpJNVN3RVE?oc=5",
    "date": "2026-12-24T08:02:48.000Z",
    "category": "雇用動向"
-  },
-  {
-   "title": "外国人求職者と企業をつなぎ、就職にとどまらず定着も支援",
-   "source": "매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tX1lXbDBTRlFzRFpjck1Qak1ZTjQzaDhPQlIweWhiSDZrNUpCOWQyZGVCOG1YVnFvYmh2bUJ1X3h1Q0M3RVR6bHlQTEpJNVN3RVE?oc=5",
-   "date": "2026-12-24T08:02:48.000Z",
-   "category": "技人国・留学生就職"
   },
   {
    "title": "宿泊分野特定技能・育成就労協議会",
@@ -554,18 +519,11 @@
    "category": "労働者数・統計"
   },
   {
-   "title": "特定技能1号外食分野における特定技能2号への意向調査を実施 特定技能2号の取得意向は回答者全員、一方で約4割が未学習",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45azRONmczbkNJMXBNZ1lhRUtLeURfNUxoY3RCSzhFRjdmUDhWdFVGSzhBU3MtT29BZmQxUklQRFVhU2ppWkpuVUNGN1U1Ml9MVTdkMDVvOV9xRm1kcDV4dlU3ejVhWFhQUl9F?oc=5",
-   "date": "2026-12-24T06:00:14.000Z",
-   "category": "特定技能"
-  },
-  {
    "title": "【自動車運送業×特定技能セミナー】MIRAI X holdings、1月26日に外国人ドライバー採用戦略をオンラインで無料開催！物流の人手不足の解決策を解説",
    "source": "PR TIMES",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RbWxiOHg3ZjBETHRfcFdoaTRXbUoxY0JYa3NSN1JTdVpZd1F6d1NSY2VHcmJKMmQ3OHBqdHJ5RHJqQkpyMElhN1F0YUZWVktsOXFLWHJhVmVVSjZ4S1YzM0RKdW9TQm01Q2NZ?oc=5",
    "date": "2026-12-24T06:00:02.000Z",
-   "category": "人手不足"
+   "category": "特定技能"
   },
   {
    "title": "アキヤ、累計2,000人を超える外国人材を支援するFuntocoと業務提携 支援先企業へ外国人材向け社宅を優先提供",
@@ -575,10 +533,17 @@
    "category": "雇用動向"
   },
   {
+   "title": "【農業×特定技能セミナー】MIRAI X holdings、1月21日に農業の人手不足と特定技能・育成就労の活用を解説するオンラインセミナーを無料開催！",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lamhWNDJ6bmxxN0pQcHVVLVhIMG1XcVhmU29yYmw4MExoanl6Qm5sMFR3MndhTkp1N0R5amtVVFFaQXJzbktVUm5vVzFmdVlwYnQyWjJYWHl4d1Bic0JpMWVhS0oySHR1eWdn?oc=5",
+   "date": "2026-12-24T05:00:02.000Z",
+   "category": "技能実習・育成就労"
+  },
+  {
    "title": "【介護×特定技能セミナー】MIRAI X holdings、1月19日に介護人材不足を解決する外国人採用戦略をオンラインで無料開催！育成就労の最新動向も解説",
-   "source": "Infoseek",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtWTA1VFNvUERzSW12dVhIT0EyMEpERXpKRjRpTzhGcmczbDVtalI3QTBRd0h3WnRhVl83cmZmTThYSFB3dDg4LVg3R2wzZlJDUWduSHhKWmktQkRUeHdzZ0tVWUpibnFyWVdDM0dDckNZQQ?oc=5",
-   "date": "2026-12-24T04:00:00.000Z",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3cUVQRUxzLWdjWENpZm5tcU00dF93UDBzd0RjbkdnNVVVSjRjZzF2aWM1UVl3M1B3MGZlSGpnODRqbUdSMzZXSk9Kd1p6VEptU0lfUDk0ZjNHeGVPTS1WQm5rM2QyU2s0N2s0?oc=5",
+   "date": "2026-12-24T04:00:02.000Z",
    "category": "人手不足"
   },
   {
@@ -659,18 +624,18 @@
    "category": "人手不足"
   },
   {
-   "title": "【画像】「日本語や英語の能力はどのくらい必要？」外国人留学生が企業に質問 人手不足の中で新たな人材確保へ 新潟",
-   "source": "ライブドアニュース",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WUXVxRUNIMUM3UmdvX3pvR3pURy1ObzBZS0ZVNU91ZjlCR2ZTaHNiWEZEeE5obnpWUXZucUxrMnBWVnhCTEVueklYZDJ6SVUycVdFSmJtR2N0OVl5LWtjX2JUNWkxZlotNWdrOHJNVnotSE5tV3pCTXZCSlI?oc=5",
-   "date": "2026-12-23T12:00:00.000Z",
-   "category": "人手不足"
-  },
-  {
    "title": "政府、実習実施者29者の技能実習計画の認定と監理団体2団体の許可を取り消し",
    "source": "Tokyo Brief",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY01TYXhvek9vWlhtYm1ObWhreGRZYWEwWE1yMHQ3NUdyekZIcG43TTlrMV91ZXVoQzZlQmtwTFE0WWRUZ01ZR1hLWlJIMXNnMlZZWElCWDZJZG5CdG5kQWg5a19lVjRWTC0xWFI1cDQzWlpRNGVQelB4SDVVWXgtLUNzS0VEVEhTdXpPWHBhZHRFLXZ5T3U1MmZR?oc=5",
    "date": "2026-12-23T11:11:03.000Z",
    "category": "技能実習・育成就労"
+  },
+  {
+   "title": "HD現代重工業、外国人労働者に成果給500億ウォンを支給",
+   "source": "재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5TWYxVkxwUEN5dkdsUDVIM0paVTFTSXpPaEpkTi1QNGs5MTl4Tk9pZE0yNVBJR1JRUlA4MVIwc3c0bGVMVS1YOHlQakhOcVRVUUJBb3hIVHgxd1VNd0c0ZndNWQ?oc=5",
+   "date": "2026-12-23T10:50:39.000Z",
+   "category": "賃金・待遇"
   },
   {
    "title": "技能実習生や留学生が餅つき体験 日本の正月の味を楽しむ 警察官の指導で剣道体験も 山梨・甲斐警察署（UTYテレビ山梨）",
@@ -709,10 +674,10 @@
   },
   {
    "title": "特定技能「宿泊分野」に外国人留学生200名以上が受験、2027年2月2日にオンライン採用マッチングイベントを開催",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZnB5bTRWaUs5MXlUSkdvYUFDUllUZ1hWY0VEbnQ3T2FnVW9BemhWNjhBTnR5RW1aQ3Y4Q3hjZEI0OGIyM3lSZmVCTTdjY3NZV2FSV29DSDhnNVJyXzB5S3h6aFFTRk1mTkJn?oc=5",
+   "source": "Infoseek",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UQTBUYngyYWdnc1hfbkRiV3U1bEVXZndhZkZFa29kc3ZTTmE2NVlrMnZ5bGZjQWVCMThzMFl5TnZOblVTZjRLd3BUdTJkc1Z5a0ZrM1h5LTlKbnpBdU93d1l2bmlKVXBkYllwY2M0Ym4wdw?oc=5",
    "date": "2026-12-23T05:16:56.000Z",
-   "category": "特定技能"
+   "category": "雇用動向"
   },
   {
    "title": "HD現代重工業、外国人賃金体系を見直し…来年から基本給引き上げへ",
@@ -748,13 +713,6 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wYWpQdVg4dWpoa1J6VGtJYU9xSExfc0NYUXlxSzE2TUdlZHpvTHF4TXh5dzZqRmpCaHNEaTdlaUtRWFRHUzNjcHNzeHV2LWkydkJWekdHUWdlMVQ0ZW92MzQ5Q3c3ZzVpczZBeUVQaw?oc=5",
    "date": "2026-12-22T23:29:07.000Z",
    "category": "特定技能"
-  },
-  {
-   "title": "建設業の外国人受け入れ、３段階で2.5万人増へ",
-   "source": "NNAアジア",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAyS3lpSXN6NmE4cHFoNXN0aU1yUlp3ckxnM1lDa0pNLUQ0TmtpSlFsVFBnV2VxWHRyMTFqVXdJVk50S1dHNXc?oc=5",
-   "date": "2026-12-22T15:00:00.000Z",
-   "category": "人手不足"
   },
   {
    "title": "斎藤知事の兵庫県は多文化共生の指針案の修正、日本人住民の多文化共生への理解不足や意識が低いとの声も",
@@ -841,11 +799,18 @@
    "category": "労働者数・統計"
   },
   {
-   "title": "【調査レポート】2026年10月度の有効求人倍率1.19倍、完全失業率2.4%",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54YWpra0djWXQ5UmE5bDA3SUVtb0hTNVd6dzNRbkh1dFMxUGN1bzRUMHF0eHJZSVZldE42M2RKc3FCNkhKdDRoZEtvY2x4VGotU1ZxVW5rQld6Q1hVODhMVnhSaEszbWpqY2kw?oc=5",
-   "date": "2026-12-21T06:40:01.000Z",
-   "category": "法改正・制度"
+   "title": "中経連、外国人材受け入れでフォーラム 行政や企業関係者らが意見交換：ニュース",
+   "source": "中日BIZナビ",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZcXVhX1ZpREQwRVJTOE9tSG9Yc1ZXNTctNTllSWYtZVJSRkRPdnFodno2WnBWSXFOVkFza0NvTXJVZ0FxaTNEVEhpS2xTMGhBMnBPenBJZUlCNWF0OTdVTEx3?oc=5",
+   "date": "2026-12-21T12:51:45.000Z",
+   "category": "雇用動向"
+  },
+  {
+   "title": "外国人活躍企業を認証 岡山県が支援へ新制度 法令順守や日本語学習支援、共生後押し",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SdVJWdWxDLWNocGpLeGxMTFFPTEwzRVFDdHBRWExTeXNHckRiUVlfNE5TYUEyTGx0ekh5U05nSjZMd2hmWE1XMUQzdDRWUHJKOHZ0bU10a2V4Si11cjlUTnItaUx2NEw0WTJpaXotTQ?oc=5",
+   "date": "2026-12-21T09:01:13.000Z",
+   "category": "雇用動向"
   },
   {
    "title": "ポーランド政府、外国人法改正案を閣議決定（ポーランド、日本、米国、韓国）",
@@ -912,10 +877,17 @@
   },
   {
    "title": "京都府長岡京市の短期大学は「日本社会の少し先を行っている」 留学生多く「文化共生力を身につけられる」",
-   "source": "京都新聞",
+   "source": "京都新聞デジタル",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aZWZOQXdFMXd3ZDJMcXJPN2dVZEticm9sVmxrTjE3c2EyelZXVV9kaGwzWlBBNlZtTWhiZjgyNjE5QzRza1B4cjR1WlhDcUs5T2hlbUs2ZUg?oc=5",
    "date": "2026-12-20T19:55:00.000Z",
    "category": "技人国・留学生就職"
+  },
+  {
+   "title": "神戸・三宮のベトナム料理店で男性が刺され重傷負った事件 ベトナム国籍の技能実習生の男（24）を殺人未遂容疑で逮捕",
+   "source": "ABCテレビ",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56Z0lDeTJaeUg3dTJQSGNHMkViMWQ5cDJBOVRWSDRTRDFIZ1RiN19jX216ejZKTWhfMlh4cWdFR243VGZHbHJmSU5XZV9LX3Z5Z1FHVHJKOGhoZ04wLUpmMXRB?oc=5",
+   "date": "2026-12-20T14:00:30.000Z",
+   "category": "技能実習・育成就労"
   },
   {
    "title": "育成就労、「航空」分野を追加へ 政府、有識者会議に提示",
@@ -930,6 +902,13 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRX3pvSHNySUZodExhREFzeFVhdkZwR2U2bVpMNndmbjh3VkJ0eUhaMzlPZjJUVW5EYmtVd240cWxKX0h0Sl9XQ1FadnZFNUc1bWZIQl9ESUNaazJX?oc=5",
    "date": "2026-12-20T10:41:00.000Z",
    "category": "賃金・待遇"
+  },
+  {
+   "title": "コンビニで働く外国人はどこの国が多い？急増の理由と最新雇用データ",
+   "source": "abvmucet25.co.in",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJOFZXVEpIRUFEU1ZYaUZib2NZUGx0NDdVUjNIU0YxZ3ZoaWQyRnVZQzJXd2ZSYTFaeFctaDFMSnozYUJOQWhwbUd5VTNVbzlyclBkNEo0bUpkQnBENTFKeXgwNTkzZUdFZXhDbkdtdnpZUEY3?oc=5",
+   "date": "2026-12-20T08:00:00.000Z",
+   "category": "労働者数・統計"
   },
   {
    "title": "ひろゆき氏 外国人技能実習生巡り私見「日本人の税金は高くなり、日本人の失業者が増える」理由も説明（スポニチアネックス）",
@@ -1030,13 +1009,6 @@
    "category": "技人国・留学生就職"
   },
   {
-   "title": "【採用担当者向け】2027年に向けた外国人採用戦略 特定技能・技人国の最新動向と育成就労制度をセミナーで解説",
-   "source": "Infoseek",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LS1dNejBrbWdhTjlIZDZ3VzZodUFPY2hsX2ZkR3dVOWlXLTQzc1N0S0VNY2J0LWtUbHRWU1dmdEplQUgwTkR2YkhXLUp1YzlGVkRRblZUNXY3TWhBcjVyb0g3cEQzX1dJNUdLTHQxc3Axdw?oc=5",
-   "date": "2026-12-18T04:00:00.000Z",
-   "category": "雇用動向"
-  },
-  {
    "title": "「受け入れた後」が問われる時代へ 育成就労・留学生・特定技能の現場に求められる3つの視点｜平山裕康",
    "source": "JIJICO",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kZFM1UF80WFNOLW9TOHFfUUFQdHhtWUI4S25IRVloMW14aHJSTDhWMmtON0tmNlhPRUFWZV9TdXRoWGVWV0I1bGZQTFBPRDVoN1hpMmhoNmVEa2FEX01jbW1iNDR2QldB?oc=5",
@@ -1058,18 +1030,18 @@
    "category": "人手不足"
   },
   {
-   "title": "富山市女性襲撃事件で中国籍技能実習生を再逮捕 別の知人女性への殺人未遂疑い（テレビ朝日系（ANN））",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiUnBfRVZuZ1ZBSEFjZlVSXzBvSHZFTVZndTc3ZVhhalpZYlBWRUthcFMwQnFaSlpEbU53aXV5UTJ2Q1E2czZwR0ZNZzdmazJtQmROdlN2cWhqNFhqbWJOcDFqUzFLMkt6TzhOUzRHMURnWGtFdWctN21SQ2xSQmc?oc=5",
-   "date": "2026-12-17T08:00:00.000Z",
-   "category": "技能実習・育成就労"
-  },
-  {
    "title": "「特定技能」外国人への暴行問題 町議の辞職勧告決議案を可決 (毎日新聞)",
    "source": "Yahoo!ニュース",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTk94UFE0aUlaS2ZOazBpbTNoZ3pIa2dIYXRNdWhyX3hoUnpfSTV0bkxfaUR1a01CVDBSZ04yNEJURU1yWF9kVXFVUWZSamJUNkFUZG1XNU0xM2Z6YWlpSENyUGRTWTdXa0xpOHBhUjhNTmdnZF91dy1OQURzd2FubnpkVXV5WFd3YjlETmZn?oc=5",
    "date": "2026-12-17T08:00:00.000Z",
    "category": "特定技能"
+  },
+  {
+   "title": "🌱【一人ひとりの力が花めく職場へ！】福島市で素晴らしい取り組みをされている企業の皆さまをご紹介...",
+   "source": "選挙ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZR2FuX09fSVRKQUZGLWMwS0hfVEk3OVA0SmVBME9DSGRWRUFzY19FRjFCSU1CNElVTDY4eWx4QUpTbldyZDFqQnJaOHNNTW5GdVVSQWZ0eUxGR0N6a19n?oc=5",
+   "date": "2026-12-16T22:19:53.000Z",
+   "category": "雇用動向"
   },
   {
    "title": "【地域を診る】外国人労働者をめぐる新しい知見 地域経済学会年次大会に参加して 京都橘大学学長 岡田知弘氏",
@@ -1079,9 +1051,9 @@
    "category": "労働者数・統計"
   },
   {
-   "title": "【開催終了】（11月2日開催）「外国人材マネジメントセミナー・ワークショップ」の開催について",
+   "title": "【開催終了】「外国人雇用に関する労務管理・法令順守セミナー」の開催について（9月2日開催）",
    "source": "鹿児島県公式ホームページ",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWNlSF9NQW5mc19hZ3FsczlZZUk1TTlSVXhPVnpITmQyVFdodUdpZTBzWnF5MlQ3VHdaMHNMSzdxSUlrQ2RJRXZLSUNuOGNBSEdON2tHR0JXcE1mMXJDaDlGUWhaeFd0ZE9obkgtcFlfX1lLdFk2R3k1YlNNRkdTRmxVVUp4WE10OFpUT3VZaFV1WXNXU1d6RGRfNlNld242M1E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWZ0RqcjI0My1pSzRGTkJOai0tWlk5T0Nha3Y3RFhLSEFGQmFUbVZFVmp3NmN1M2k5YjNmVVhxaWJqSi1wa0dPcEdYekZ3dF9nWUFOb01HU1lManZYSENEODZhOGVFUjdtN24w?oc=5",
    "date": "2026-12-16T08:00:00.000Z",
    "category": "雇用動向"
   },
@@ -1093,16 +1065,16 @@
    "category": "雇用動向"
   },
   {
-   "title": "在留資格更新費の増額、企業の4割が外国人材の日本での就労意欲低下を懸念 特定技能外国人の71.7％が「日本での就労意欲に影響」と回答",
-   "source": "PR TIMES",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLS1RNempobTJ2V3RkXzRZWndkVnVtY1c0elBxTDFvOGp6N3ZEWHJMMklWS1BOUVd5SlA3WTZLNXoxVkM0NkFTdjAzSDBZQklLY0RadjJjT1FNYmJGdnZCeFlzcEVWVWNxSXE4?oc=5",
+   "title": "【開催終了】（11月2日開催）「外国人材マネジメントセミナー・ワークショップ」の開催について",
+   "source": "鹿児島県公式ホームページ",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWNlSF9NQW5mc19hZ3FsczlZZUk1TTlSVXhPVnpITmQyVFdodUdpZTBzWnF5MlQ3VHdaMHNMSzdxSUlrQ2RJRXZLSUNuOGNBSEdON2tHR0JXcE1mMXJDaDlGUWhaeFd0ZE9obkgtcFlfX1lLdFk2R3k1YlNNRkdTRmxVVUp4WE10OFpUT3VZaFV1WXNXU1d6RGRfNlNld242M1E?oc=5",
    "date": "2026-12-16T08:00:00.000Z",
    "category": "雇用動向"
   },
   {
-   "title": "企業向け「外国人材とともに成長する職場づくりセミナー」開催 岡山県",
-   "source": "KSBニュース",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UWVVicXlPTHlkQk1tTDNuVERvVERSVUIzMVc3SFUtc0I2T2UzdEdMRXJqbjQ5bElGdy1oSjgzSUR1dGREMGJkZi1qYU1yS1pt?oc=5",
+   "title": "在留資格更新費の増額、企業の4割が外国人材の日本での就労意欲低下を懸念 特定技能外国人の71.7％が「日本での就労意欲に影響」と回答",
+   "source": "PR TIMES",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLS1RNempobTJ2V3RkXzRZWndkVnVtY1c0elBxTDFvOGp6N3ZEWHJMMklWS1BOUVd5SlA3WTZLNXoxVkM0NkFTdjAzSDBZQklLY0RadjJjT1FNYmJGdnZCeFlzcEVWVWNxSXE4?oc=5",
    "date": "2026-12-16T08:00:00.000Z",
    "category": "雇用動向"
   },
@@ -1191,9 +1163,9 @@
    "category": "雇用動向"
   },
   {
-   "title": "在留資格「特定技能」「育成就労」、介護や建設など7分野の運用変更（朝日新聞）",
-   "source": "Yahoo!ニュース",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02Um04NlVXZ3J2S2V3d0FYQ3l2bDNWWl9VVm5fVjB6dEdNU2NfMGY2amVJc0k1UFliOWRscmNpOVlaTUZkZ2JzSkNLZ1dHOWRhZjlkQmRWRDBjYnM4V085NXRfcU1KSFVMVi1RSGpRZWxWM1YteGkzQlhoVEJJREU?oc=5",
+   "title": "外国人労働者の在留資格「特定技能」給食業務で受け入れ再開方針を閣議決定 深刻な人手不足で緊急措置",
+   "source": "千葉テレビ放送株式会社",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rZ0NNX0F2b3J2SkdwT1JqNElTNkJMN1MzWnU2eVRyejZib2lXYVAyQnlIN2xicXBZRjhRQWJURlVtSjVWc0VwR0pFVlhQWDRFVWg3NXVfVzZiNVVZbFpr?oc=5",
    "date": "2026-12-15T08:00:00.000Z",
    "category": "人手不足"
   },
@@ -1247,6 +1219,13 @@
    "category": "技能実習・育成就労"
   },
   {
+   "title": "同居人切りつけたベトナム人技能実習生を家裁送致 札幌地検",
+   "source": "北海道新聞デジタル",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZOXN0V0RsR09Ncl9Ka3RvNGtneTg3ejU5Z1oxS01HMlRlMS1XUC01UU1aSkp2WEQ5MzNoakF5TXVSajB6OHlzbnVibFl5b1EtSUpWZFQ0YzRHdw?oc=5",
+   "date": "2026-12-15T08:00:00.000Z",
+   "category": "技能実習・育成就労"
+  },
+  {
    "title": "「給食」は別分野で受け入れ 特定技能、外食業上限は据え置き",
    "source": "東京新聞",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zQm5kM2dGMWVxZ0h3NTdoRXhDRE9mRVRfUThVMzZlU1pOUmtyMmtnclZvRkxadXJtV0JmWl92NHQ0VTFrRGNwSFZmemxpV242NGIw?oc=5",
@@ -1275,13 +1254,6 @@
    "category": "雇用動向"
   },
   {
-   "title": "外国人労働者の在留資格「特定技能」給食業務で受け入れ再開方針を閣議決定 深刻な人手不足で緊急措置",
-   "source": "au Webポータル",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLUzZIaHJMZVlOZzVZUXZMTlpINVJFdjJvSUtpcEd0ZUNsb3dTaFNEb0p4al9wc0FqdHN0RGtkRGU0SXJuVmVodmwxZ2s2NHNNLW1VY19FaXVNUXpyR0VaQjB6UDJGTEpKcnhvNTln?oc=5",
-   "date": "2026-12-14T08:00:00.000Z",
-   "category": "人手不足"
-  },
-  {
    "title": "キム教授「移民政策は逆転の発想、途上国の16歳天才5000人を韓国へ」",
    "source": "조선일보",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUg2X1J1aU9DN2NPNzdYa21VOXVLdlVUOFZ2QkdHdmlOQ3ZwbnFnOXdMaHJsX2ZIYm9yb1hLQWNheFJwNzJOZ0V6c1c0VURUM0t2V2ZxaXJRZ1l1NzVkQlhRN05wdW1nQmpnUVNzT2ZVcGRiSFJMZTNlNVJNZU5oVA?oc=5",
@@ -1292,6 +1264,13 @@
    "title": "特定技能「外国人運転士」を西肥バスが初採用 深刻な人材不足の解消に期待 ネパール出身の男性が「安全第一の運転士を目指す」",
    "source": "FNNプライムオンライン",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aTHgtbFdrVDZqazVjamk3bDVnUklValZEbzdGTHJEWEllaUhIaWY1VDlyRmZfQ05xWXZ1Nm1vZDBseTloVHpQWWxwYmZZUQ?oc=5",
+   "date": "2026-12-14T08:00:00.000Z",
+   "category": "特定技能"
+  },
+  {
+   "title": "深刻化する運転士不足の救世主に… 県内初「特定技能の外国人バス運転士」西肥バスが採用《長崎》",
+   "source": "日テレNEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcktid1BoUElfWFMtNi1fVUhtM3ZjcDV5VENUcU1FcXc5WjFmejVQVE45blJQQW1Rd3liaXIwTTRVUzRSQ2JjVHJEVUljWmtwRFVsRHpxVmluVENVbFJydGVpRjRWQWp3bVlYbG12NDRUSG9PcUtWUXhEeWVtTUVqN00wWkNJX00?oc=5",
    "date": "2026-12-14T08:00:00.000Z",
    "category": "特定技能"
   },
@@ -1363,13 +1342,6 @@
    "source": "エコノミックニュース",
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA4bkxvb0p1elNxTFlwYVBDZ2VQaTU3d0IzU3FrOWp0UTFxUUV5aF9tbzVOOHh2MEdRS283Q1ZEc01DQQ?oc=5",
    "date": "2026-12-12T03:40:00.000Z",
-   "category": "雇用動向"
-  },
-  {
-   "title": "中経連、外国人材受け入れでフォーラム 行政や企業関係者らが意見交換：ニュース",
-   "source": "中日BIZナビ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Wc09fNkFmOHRiTmFoWWFRRG5IVEFJaUtaaTB3TWd6OHhxa1J3TjVsOUk4WHhYYVNVZlNCT3h6Nm0waHBWTFoxcWRHSUJERHZkeXRKdDRoaC01TGJ6SE8w?oc=5",
-   "date": "2026-12-11T16:42:10.000Z",
    "category": "雇用動向"
   },
   {
@@ -1474,13 +1446,6 @@
    "title": "特定技能の外国人への暴行問題で町議に辞職勧告決議案 刑事告訴で警察捜査中「議会として見過ごせない」過半数6人の賛同で可決見通し 北海道京極町",
    "source": "TBS NEWS DIG",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83dkdlT3BvNlJZd1JxcV8yWFZSYjc4R1QyYjdzZUtHUnBUMF9MOXZ4SmRaX2JDSVVzbmJMekRvUTdKVnZ2TWFpRHZqNk52MzZEWlFRb3NMcw?oc=5",
-   "date": "2026-12-11T08:00:00.000Z",
-   "category": "特定技能"
-  },
-  {
-   "title": "特定技能の外国人への暴行問題で町議に辞職勧告決議案 刑事告訴で警察捜査中「議会として見過ごせない」過半数6人の賛同で可決見通し 北海道京極町 | 北海道のニュース｜HBC北海道放送 (1ページ)",
-   "source": "TBS NEWS DIG",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94QXpHOGQ3S0VNbnZzOE9EZzNfNm5BTmxPOUQ2WFluSDNoMUxfa3E5eUd1MXhocENmNWQ3VVZWTDUxRG5jSE1MRmxkMTU4ZEFUZWZoaXk4LU9VYmcwUENBTGFKckpIZ0k?oc=5",
    "date": "2026-12-11T08:00:00.000Z",
    "category": "特定技能"
   },
@@ -1654,7 +1619,7 @@
   },
   {
    "title": "京都府南部で外国人の「転入超過」が目立つ背景 「西日本最大級」の団地も要因か 人口動態調査から",
-   "source": "京都新聞",
+   "source": "京都新聞デジタル",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEeWdCYXNSb0p6b2VzN0xXZ2NjeUsxdmc4TDhxZ29hTlpOeVpFVTNmM0J5ZFROck5RTWZ4bWpQOUpuQnpXb3l0RjBrYWFxVjFPeFFWZDdSWUI?oc=5",
    "date": "2026-12-09T08:00:00.000Z",
    "category": "労働者数・統計"
@@ -1765,13 +1730,6 @@
    "category": "労働者数・統計"
   },
   {
-   "title": "長榮航空の外国人客室乗務員が1000人突破、台湾の労働組合が労働部に抗議し台湾人乗務員の締め出しを指摘",
-   "source": "BigGo ファイナンス",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxMXZXUGdBTDZlSUNvQmdJZEhMNG5NTHMxbFo3Rm9LUnhDWDk1NWVOVnlPOU5CbHhCNDluTU5RZE5IbWI5UEZPQmlUSnB4M2ZackFBaENKMTBMQlJidjl2UHZXdFhROXJTYXdzYTRET1pJay1o?oc=5",
-   "date": "2026-12-08T08:00:00.000Z",
-   "category": "賃金・待遇"
-  },
-  {
    "title": "技能実習責任者から育成就労責任者へ｜2027年4月の移行で受入れ企業の体制は何が変わるのか",
    "source": "エヌ・ビー・シー協同組合",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tSnJzQlNzdG0wVDlzaElIZEpwV3MyWU9nXzRBNzlEdUlmYlVvdDRQNzMwX21JY0R6aTBlbnl5RVJYVld6UkFtTXE4bmg3TGZBMFJJdA?oc=5",
@@ -1824,6 +1782,13 @@
    "title": "ジェトロ、日本学生支援機構の協力による留学生と企業との交流会を初開催(日本) | ビジネス短信 ―ジェトロの海外ニュース",
    "source": "ジェトロ（日本貿易振興機構）",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10alIzM2R1SFNvMTc2N3dfVTFBa2JXcVZIU3lXcmNsbU5abTNKazRWeXFPVTNkV2ZXcWpiQkpURjB4MzhsbFY3TFRlSFFpbUwwVlZmNmJnNm9rVE5RM0VKbk9DeDdlSmZXbnVNdWJB?oc=5",
+   "date": "2026-12-08T08:00:00.000Z",
+   "category": "技人国・留学生就職"
+  },
+  {
+   "title": "株式会社SKILL BATON、岩谷学園で留学生向け就職講演",
+   "source": "Dellows News",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kdjNncmZ1LTJFZUtHOExHbFg3QVFTeGxsTVB1UzJ5azVwX2VvZ1h6Uk9heUt5b24xM0R3bU8yZnRzem9MQ25v?oc=5",
    "date": "2026-12-08T08:00:00.000Z",
    "category": "技人国・留学生就職"
   },
@@ -2031,6 +1996,13 @@
    "category": "人手不足"
   },
   {
+   "title": "飲食店向け外国人労働者、約1万6,000人分の雇用枠を承認",
+   "source": "mtown.my",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ydXBrN0hfb2lxbmxYNW9HVTl2bEQyQmI3ZjhjM3pqQmcwR28wUmRUdzQ0TUI1NUlab1d2ejJONGhFaVZVdERQd0p1d1cteHZVR3R6RTY0TmV4aW1XbFpEMW9aamxZamIxcjVJOGpUcDFKcDlUODlYSXFhNnU?oc=5",
+   "date": "2026-12-04T08:00:00.000Z",
+   "category": "法改正・制度"
+  },
+  {
    "title": "学校教育費の新たな税控除、導入予定なし 既存の支援制度は継続",
    "source": "mtown.my",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFd0tybkd4bzF3bU5ZZDEzZDQ3LWRXUXVmRnRneWtuNGxrTDFiMnZMaEF2WExUc05uem9oVlgtcF9Tb1hoR3d6SVl0Zk1vWmFIczFjakt3V2s0X2JrSGNaclpOWFVKOE5iRjl1VjdnS3Z3dG14UDlz?oc=5",
@@ -2073,13 +2045,6 @@
    "category": "技能実習・育成就労"
   },
   {
-   "title": "2027年4月「育成就労制度」を見据えた外国人材の受け入れ・定着AIアセスメント",
-   "source": "ASCII.jp",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TLXh3bHMwN0Naa3B1VmJSckRTV1hULUFKanVQWlFOV3ZveFo5OUI5Y3dBeXlabzJmUTl0cmJ2amllYTMzZlQ4QXc4QjJCb29keW9IZA?oc=5",
-   "date": "2026-12-04T08:00:00.000Z",
-   "category": "技能実習・育成就労"
-  },
-  {
    "title": "「なんで飲食だけ」特定技能１号受け入れ停止、神奈川も人材獲得競争が激化",
    "source": "カナロコ",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KTDJpdkpaZEk5cGlZUmhCa1hER2kyWE9jOGJLTkVuUnpGM0lyc2lVWWJPRXVmQ0NXTXB0eGNxTjBHclR3eTNqQjRTYWYyTXhRckx3eE1PNlZ4YWc5dWtGSTdySktxeUE?oc=5",
@@ -2113,6 +2078,41 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13VU50QWtyUTFiZ3J6b2xReHZaV3pkQUoxSnJCck54YXE5TmhQVkJ2eDFYenZLZzhWX3ZOeVMyUk8zSlpWQk5WTlJ1bVN3UVJm?oc=5",
    "date": "2026-12-03T08:00:00.000Z",
    "category": "雇用動向"
+  },
+  {
+   "title": "「世界！びっくり・ふしぎ・ほっこりエピソード展」巡回展を開催しています",
+   "source": "袋井市",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4YTFHNjBaOFRLcFphZDh2UHphZ3RWbEtNa1J4UUt4SDk5N3VwVU83Nmp5dG1zWjBvWlRoWGtnOFlYZ09iT1FMazlkelgxY3d2R0VaZDhCeFFnSzlpd1RsQUVlaW4tMWRFeWJhYUxob05ERlNob1djMw?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "category": "雇用動向"
+  },
+  {
+   "title": "行政入札の多言語対応を支援 ～ 入札事業者様向け「入札アライアンス事業」を強化",
+   "source": "山陽新聞",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSDhoVEEtVjRTWXpwd0IzbWJxUW9iRjV0VHJaeDdOb1N2RlZFaGFrLS1udmF0LW53anhSWEppaTBSc25ua0RaV1VTNVVWT0tCY1pFTzJvbVlaRVhYYV9KQk5Nb1pQQm40ems2QTVwTEFMbGx2cm80MDdGcVV3aTB1Z3RwV3ZCTHh0SmpvNjNR?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "category": "雇用動向"
+  },
+  {
+   "title": "外国人労働者が増えた産業は？2021～2025年の増加率ランキングTOP8",
+   "source": "DXマガジン",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14bFp4ZUIxY1hsa3luT3UwejBSd19jZHFESnFXUzd0Um1NRWQ4ZDFrQkpCT1E3b2ZYYnZVcWgxUFFxOWxhenh3?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "category": "労働者数・統計"
+  },
+  {
+   "title": "台湾コンビニ、人手不足対策で新機軸 全家は「人と機械の協働」、統一超は外国人学生の正社員登用へ",
+   "source": "BigGo ファイナンス",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03Z1h3YVJoRGFrWmZ3LWhLcTJBWnBvY1lIaXpDMkVHd2E5d1AtYmRIVnJzcE1TakcxLVFiaGNQSHo0dkhubGpsNmotbmFQdjdsSC1KVGd1WE5QMWo3MVZlbnh1NHd6S0UtZDdxN3ZuTkNXQWZK?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "category": "人手不足"
+  },
+  {
+   "title": "北広島市季節労働者通年雇用促進支援協議会",
+   "source": "北海道北広島市",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tWUVTTVMxVmlaYjFLd2N2UC1KdDhnTHAwcHpYSEJZWWVsdFU1bXgwajNpZFlMOWREaXk3Q2JkcXlKUXpCWDNaRXpLRUdzV1c0WERqWTVfRDYzdlg1WDlhSG93VnI1WDBlMVhUNzVnVVp2WTl6NnFhelFLRQ?oc=5",
+   "date": "2026-12-03T08:00:00.000Z",
+   "category": "法改正・制度"
   }
  ]
 }
